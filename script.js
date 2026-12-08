@@ -142,6 +142,16 @@ form.addEventListener("submit", (event) => {
     form.reset();
 });
 
+// ===== Төменгі батырманы форма көрініп тұрғанда жасыру =====
+const mobileCta = document.getElementById("mobileCta");
+const registerSection = document.getElementById("register");
+
+if ("IntersectionObserver" in window) {
+    new IntersectionObserver((entries) => {
+        mobileCta.classList.toggle("hide", entries[0].isIntersecting);
+    }).observe(registerSection);
+}
+
 // ===== Модаль терезені жабу =====
 const modal = document.getElementById("modal");
 
