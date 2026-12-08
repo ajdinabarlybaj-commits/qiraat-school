@@ -1,0 +1,1022 @@
+/* ===== Түстер мен жалпы баптаулар ===== */
+:root {
+    --green: #0f5b4a;
+    --green-dark: #0a3d32;
+    --gold: #c9a24a;
+    --gold-light: #f3e7c6;
+    --bg: #fbf8f1;
+    --text: #1f2a27;
+    --muted: #5f6b67;
+    --white: #ffffff;
+    --error: #c0392b;
+    --radius: 18px;
+    --shadow: 0 8px 30px rgba(15, 91, 74, 0.08);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 80px;
+}
+
+body {
+    font-family: "Manrope", Arial, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.6;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+.container {
+    width: 100%;
+    max-width: 1140px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.container--narrow {
+    max-width: 760px;
+}
+
+/* ===== Батырмалар ===== */
+.btn {
+    display: inline-block;
+    background: var(--green);
+    color: var(--white);
+    border: 2px solid var(--green);
+    padding: 14px 30px;
+    border-radius: 40px;
+    font: inherit;
+    font-weight: 700;
+    cursor: pointer;
+    text-align: center;
+    transition: 0.25s;
+}
+
+.btn:hover {
+    background: var(--green-dark);
+    border-color: var(--green-dark);
+    transform: translateY(-2px);
+}
+
+.btn--ghost {
+    background: transparent;
+    color: var(--green);
+}
+
+.btn--ghost:hover {
+    background: var(--green);
+    color: var(--white);
+}
+
+.btn--small {
+    padding: 8px 20px;
+}
+
+.btn--full {
+    width: 100%;
+    background: var(--gold);
+    border-color: var(--gold);
+    color: var(--green-dark);
+}
+
+.btn--full:hover {
+    background: #b38d38;
+    border-color: #b38d38;
+}
+
+/* ===== Навигация ===== */
+.topbar {
+    position: sticky;
+    top: 0;
+    z-index: 50;
+    background: rgba(251, 248, 241, 0.92);
+    backdrop-filter: blur(8px);
+    border-bottom: 1px solid rgba(15, 91, 74, 0.08);
+}
+
+.topbar__inner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: 70px;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-weight: 800;
+    font-size: 20px;
+    color: var(--green);
+}
+
+.logo__ar {
+    display: grid;
+    place-items: center;
+    width: 40px;
+    height: 40px;
+    border-radius: 12px;
+    background: var(--green);
+    color: var(--gold);
+    font-family: "Amiri", serif;
+    font-size: 24px;
+}
+
+.logo--light {
+    color: var(--white);
+}
+
+.nav {
+    display: flex;
+    align-items: center;
+    gap: 28px;
+    font-weight: 600;
+}
+
+.nav a:not(.btn):hover {
+    color: var(--gold);
+}
+
+.menu-btn {
+    display: none;
+    background: none;
+    border: none;
+    font-size: 28px;
+    color: var(--green);
+    cursor: pointer;
+}
+
+/* ===== Басты бөлім ===== */
+.hero {
+    padding: 70px 0 90px;
+    background:
+        radial-gradient(circle at 85% 20%, var(--gold-light) 0, transparent 40%),
+        var(--bg);
+}
+
+.hero__inner {
+    display: grid;
+    grid-template-columns: 1.1fr 0.9fr;
+    gap: 50px;
+    align-items: center;
+}
+
+.badge {
+    display: inline-block;
+    background: var(--gold-light);
+    color: #7a5d1c;
+    padding: 6px 16px;
+    border-radius: 30px;
+    font-size: 14px;
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+
+.hero h1 {
+    font-size: 52px;
+    line-height: 1.15;
+    font-weight: 800;
+    margin-bottom: 20px;
+}
+
+.accent {
+    color: var(--green);
+    position: relative;
+}
+
+.accent::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 4px;
+    height: 10px;
+    background: var(--gold);
+    opacity: 0.35;
+    z-index: -1;
+}
+
+.hero__lead {
+    font-size: 18px;
+    color: var(--muted);
+    margin-bottom: 32px;
+    max-width: 520px;
+}
+
+.hero__actions {
+    display: flex;
+    gap: 14px;
+    flex-wrap: wrap;
+}
+
+.stats {
+    display: flex;
+    gap: 40px;
+    list-style: none;
+    margin-top: 44px;
+}
+
+.stats strong {
+    display: block;
+    font-size: 28px;
+    color: var(--green);
+}
+
+.stats span {
+    color: var(--muted);
+    font-size: 14px;
+}
+
+.hero__art {
+    position: relative;
+}
+
+.art-card {
+    background: var(--green);
+    color: var(--white);
+    border-radius: 28px;
+    padding: 60px 30px;
+    text-align: center;
+    box-shadow: 0 20px 50px rgba(15, 91, 74, 0.3);
+    background-image:
+        repeating-linear-gradient(45deg, rgba(255,255,255,0.04) 0 2px, transparent 2px 22px),
+        repeating-linear-gradient(-45deg, rgba(255,255,255,0.04) 0 2px, transparent 2px 22px);
+}
+
+.art-card__ar {
+    font-family: "Amiri", serif;
+    font-size: 48px;
+    color: var(--gold);
+    line-height: 1.4;
+    direction: rtl;
+}
+
+.art-card__kz {
+    margin-top: 10px;
+    font-size: 18px;
+    opacity: 0.85;
+}
+
+.letters {
+    display: grid;
+    grid-template-columns: repeat(8, 1fr);
+    gap: 8px;
+    margin-top: 18px;
+    direction: rtl;
+}
+
+.letters span {
+    display: grid;
+    place-items: center;
+    aspect-ratio: 1;
+    background: var(--white);
+    border-radius: 12px;
+    font-family: "Amiri", serif;
+    font-size: 24px;
+    color: var(--green);
+    box-shadow: var(--shadow);
+}
+
+/* ===== Бөлімдер ===== */
+.section {
+    padding: 90px 0;
+}
+
+.section--tinted {
+    background: #f1ece0;
+}
+
+.section__title {
+    font-size: 36px;
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+.section__sub {
+    text-align: center;
+    color: var(--muted);
+    margin-bottom: 50px;
+}
+
+/* Артықшылықтар */
+.features {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 22px;
+}
+
+.feature {
+    background: var(--white);
+    padding: 30px 24px;
+    border-radius: var(--radius);
+    box-shadow: var(--shadow);
+    transition: 0.25s;
+}
+
+.feature:hover {
+    transform: translateY(-6px);
+}
+
+.feature__icon {
+    font-size: 32px;
+    margin-bottom: 14px;
+}
+
+.feature h3 {
+    margin-bottom: 8px;
+    font-size: 18px;
+}
+
+.feature p {
+    color: var(--muted);
+    font-size: 15px;
+}
+
+/* Ұстаз */
+.teacher {
+    display: grid;
+    grid-template-columns: 0.75fr 1.25fr;
+    gap: 30px;
+    align-items: start;
+}
+
+.teacher__card {
+    background: var(--green);
+    color: var(--white);
+    border-radius: 24px;
+    padding: 40px 28px;
+    text-align: center;
+    position: sticky;
+    top: 90px;
+}
+
+.teacher__avatar {
+    width: 120px;
+    height: 120px;
+    margin: 0 auto 20px;
+    border-radius: 50%;
+    border: 3px solid var(--gold);
+    display: grid;
+    place-items: center;
+    font-family: "Amiri", serif;
+    font-size: 56px;
+    color: var(--gold);
+    background: var(--green-dark);
+}
+
+.teacher__card h3 {
+    font-size: 22px;
+    line-height: 1.3;
+}
+
+.teacher__role {
+    opacity: 0.8;
+    margin-top: 6px;
+}
+
+.teacher__ijaza {
+    display: inline-block;
+    margin-top: 14px;
+    background: var(--gold);
+    color: var(--green-dark);
+    font-weight: 800;
+    font-size: 14px;
+    padding: 6px 16px;
+    border-radius: 20px;
+}
+
+.socials {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-top: 26px;
+}
+
+.social {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    padding: 12px;
+    border-radius: 14px;
+    background: rgba(255, 255, 255, 0.08);
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    font-weight: 700;
+    transition: 0.25s;
+}
+
+.social:hover {
+    background: var(--gold);
+    color: var(--green-dark);
+}
+
+.social svg {
+    width: 20px;
+    height: 20px;
+    fill: currentColor;
+}
+
+.teacher__about {
+    background: var(--white);
+    border-radius: 24px;
+    padding: 36px;
+    box-shadow: var(--shadow);
+}
+
+.teacher__about h3 {
+    color: var(--green);
+    font-size: 21px;
+    margin-bottom: 10px;
+}
+
+.teacher__about p {
+    color: var(--muted);
+    margin-bottom: 22px;
+}
+
+.teacher__about strong {
+    color: var(--text);
+}
+
+.qiraat {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px;
+    margin-bottom: 22px;
+}
+
+.qiraat div {
+    background: #f7f3e8;
+    border-left: 4px solid var(--gold);
+    border-radius: 10px;
+    padding: 10px 14px;
+}
+
+.qiraat b {
+    display: block;
+    color: var(--green);
+}
+
+.qiraat span {
+    font-size: 14px;
+    color: var(--muted);
+}
+
+.teacher__note {
+    margin-bottom: 0 !important;
+    font-style: italic;
+}
+
+.footer__social {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.footer__social a:hover {
+    color: var(--gold);
+}
+
+/* Деңгейлер */
+.levels {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+}
+
+.level {
+    background: var(--white);
+    padding: 34px 28px;
+    border-radius: var(--radius);
+    box-shadow: var(--shadow);
+    border-top: 5px solid var(--gold);
+}
+
+.levels--4 {
+    grid-template-columns: repeat(4, 1fr);
+}
+
+.level__text {
+    color: var(--muted);
+}
+
+.level--featured {
+    border-top-color: var(--green);
+    transform: scale(1.03);
+}
+
+.level__tag {
+    font-size: 13px;
+    font-weight: 700;
+    color: var(--gold);
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.level h3 {
+    font-size: 24px;
+    margin-top: 6px;
+}
+
+.level__ar {
+    font-family: "Amiri", serif;
+    font-size: 26px;
+    color: var(--green);
+    margin-bottom: 18px;
+}
+
+.level ul,
+.price ul {
+    list-style: none;
+}
+
+.level li,
+.price li {
+    padding: 8px 0 8px 28px;
+    position: relative;
+    border-bottom: 1px dashed #e6dfcf;
+}
+
+.level li::before,
+.price li::before {
+    content: "✓";
+    position: absolute;
+    left: 0;
+    color: var(--green);
+    font-weight: 800;
+}
+
+/* Бағалар */
+.prices {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+    align-items: center;
+}
+
+.price {
+    position: relative;
+    background: var(--white);
+    padding: 36px 30px;
+    border-radius: var(--radius);
+    box-shadow: var(--shadow);
+    text-align: center;
+}
+
+.price ul {
+    text-align: left;
+    margin: 20px 0 28px;
+}
+
+.price--featured {
+    background: var(--green);
+    color: var(--white);
+    padding: 50px 30px;
+}
+
+.price--featured li {
+    border-bottom-color: rgba(255,255,255,0.15);
+}
+
+.price--featured li::before {
+    color: var(--gold);
+}
+
+.price--featured .btn {
+    background: var(--gold);
+    border-color: var(--gold);
+    color: var(--green-dark);
+}
+
+.price__ribbon {
+    position: absolute;
+    top: -14px;
+    left: 50%;
+    transform: translateX(-50%);
+    background: var(--gold);
+    color: var(--green-dark);
+    font-size: 13px;
+    font-weight: 800;
+    padding: 4px 16px;
+    border-radius: 20px;
+}
+
+.price__value {
+    font-size: 36px;
+    font-weight: 800;
+    margin-top: 10px;
+}
+
+.price__value span {
+    font-size: 16px;
+    font-weight: 600;
+    opacity: 0.7;
+}
+
+/* ===== Тіркелу ===== */
+.section--dark {
+    background: var(--green-dark);
+    color: var(--white);
+}
+
+.register {
+    display: grid;
+    grid-template-columns: 0.8fr 1.2fr;
+    gap: 60px;
+    align-items: start;
+}
+
+.register__info h2 {
+    font-size: 38px;
+    margin-bottom: 16px;
+}
+
+.register__info p {
+    opacity: 0.85;
+    margin-bottom: 26px;
+}
+
+.checks {
+    list-style: none;
+}
+
+.checks li {
+    padding: 8px 0 8px 34px;
+    position: relative;
+}
+
+.checks li::before {
+    content: "✓";
+    position: absolute;
+    left: 0;
+    top: 8px;
+    width: 22px;
+    height: 22px;
+    display: grid;
+    place-items: center;
+    border-radius: 50%;
+    background: var(--gold);
+    color: var(--green-dark);
+    font-size: 13px;
+    font-weight: 800;
+}
+
+.form {
+    background: var(--white);
+    color: var(--text);
+    padding: 36px;
+    border-radius: 24px;
+    box-shadow: 0 20px 50px rgba(0,0,0,0.25);
+}
+
+.field {
+    margin-bottom: 18px;
+    border: none;
+}
+
+.field-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+}
+
+.field label,
+.field legend {
+    display: block;
+    font-weight: 700;
+    font-size: 14px;
+    margin-bottom: 6px;
+}
+
+.field input,
+.field select,
+.field textarea {
+    width: 100%;
+    padding: 12px 14px;
+    border: 1.5px solid #ddd6c5;
+    border-radius: 12px;
+    font: inherit;
+    background: #fdfcf8;
+    transition: 0.2s;
+}
+
+.field input:focus,
+.field select:focus,
+.field textarea:focus {
+    outline: none;
+    border-color: var(--green);
+    box-shadow: 0 0 0 3px rgba(15, 91, 74, 0.12);
+}
+
+.field.invalid input,
+.field.invalid select {
+    border-color: var(--error);
+}
+
+.error {
+    display: block;
+    color: var(--error);
+    font-size: 13px;
+    min-height: 0;
+    margin-top: 4px;
+}
+
+.radios {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.radios label {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    padding: 10px;
+    border: 1.5px solid #ddd6c5;
+    border-radius: 12px;
+    font-weight: 600;
+    cursor: pointer;
+    margin: 0;
+}
+
+.radios label:has(input:checked) {
+    border-color: var(--green);
+    background: #eaf3ef;
+    color: var(--green);
+}
+
+.radios input {
+    accent-color: var(--green);
+}
+
+.agree {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+.agree input {
+    width: 18px;
+    height: 18px;
+    accent-color: var(--green);
+}
+
+#agreeError {
+    margin-bottom: 14px;
+}
+
+/* ===== Сұрақтар ===== */
+.faq {
+    background: var(--white);
+    border-radius: 14px;
+    box-shadow: var(--shadow);
+    margin-bottom: 14px;
+    overflow: hidden;
+}
+
+.faq summary {
+    padding: 20px 24px;
+    font-weight: 700;
+    cursor: pointer;
+    list-style: none;
+    display: flex;
+    justify-content: space-between;
+    gap: 16px;
+}
+
+.faq summary::-webkit-details-marker {
+    display: none;
+}
+
+.faq summary::after {
+    content: "+";
+    font-size: 22px;
+    line-height: 1;
+    color: var(--gold);
+    transition: 0.2s;
+}
+
+.faq[open] summary::after {
+    transform: rotate(45deg);
+}
+
+.faq p {
+    padding: 0 24px 20px;
+    color: var(--muted);
+}
+
+/* ===== Төменгі бөлім ===== */
+.footer {
+    background: #082e26;
+    color: rgba(255,255,255,0.8);
+    padding: 50px 0 30px;
+}
+
+.footer__inner {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 30px;
+}
+
+.footer__inner p {
+    margin-top: 6px;
+}
+
+.footer__copy {
+    width: 100%;
+    padding-top: 24px;
+    border-top: 1px solid rgba(255,255,255,0.1);
+    font-size: 14px;
+    opacity: 0.6;
+}
+
+/* ===== Модаль терезе ===== */
+.modal {
+    position: fixed;
+    inset: 0;
+    background: rgba(0,0,0,0.5);
+    display: grid;
+    place-items: center;
+    z-index: 100;
+    padding: 20px;
+}
+
+.modal[hidden] {
+    display: none;
+}
+
+.modal__box {
+    background: var(--white);
+    border-radius: 24px;
+    padding: 40px 30px;
+    max-width: 420px;
+    width: 100%;
+    text-align: center;
+    animation: pop 0.3s ease;
+}
+
+.modal__icon {
+    width: 70px;
+    height: 70px;
+    margin: 0 auto 18px;
+    border-radius: 50%;
+    background: var(--green);
+    color: var(--gold);
+    display: grid;
+    place-items: center;
+    font-size: 34px;
+    font-weight: 800;
+}
+
+.modal__box h3 {
+    font-size: 24px;
+    margin-bottom: 8px;
+}
+
+.modal__box p {
+    color: var(--muted);
+}
+
+.modal__ar {
+    font-family: "Amiri", serif;
+    font-size: 30px;
+    color: var(--green) !important;
+    margin: 12px 0 22px;
+}
+
+@keyframes pop {
+    from { transform: scale(0.85); opacity: 0; }
+    to   { transform: scale(1);    opacity: 1; }
+}
+
+/* ===== Планшетке бейімдеу ===== */
+@media (max-width: 960px) {
+    .hero__inner,
+    .register,
+    .teacher {
+        grid-template-columns: 1fr;
+    }
+
+    .teacher__card {
+        position: static;
+    }
+
+    .features {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .levels,
+    .prices {
+        grid-template-columns: 1fr;
+        max-width: 480px;
+        margin: 0 auto;
+    }
+
+    .level--featured {
+        transform: none;
+    }
+
+    .levels--4 {
+        grid-template-columns: repeat(2, 1fr);
+        max-width: none;
+    }
+}
+
+/* ===== Телефонға бейімдеу ===== */
+@media (max-width: 720px) {
+    .menu-btn {
+        display: block;
+    }
+
+    .nav {
+        position: absolute;
+        top: 70px;
+        left: 0;
+        right: 0;
+        flex-direction: column;
+        gap: 0;
+        background: var(--bg);
+        border-bottom: 1px solid #e6dfcf;
+        display: none;
+        padding: 10px 20px 20px;
+    }
+
+    .nav.open {
+        display: flex;
+    }
+
+    .nav a {
+        width: 100%;
+        padding: 12px 0;
+        text-align: center;
+    }
+
+    .hero {
+        padding: 40px 0 60px;
+    }
+
+    .hero h1 {
+        font-size: 36px;
+    }
+
+    .stats {
+        gap: 24px;
+    }
+
+    .art-card__ar {
+        font-size: 34px;
+    }
+
+    .levels--4 {
+        grid-template-columns: 1fr;
+    }
+
+    .letters {
+        grid-template-columns: repeat(4, 1fr);
+    }
+
+    .section {
+        padding: 60px 0;
+    }
+
+    .section__title,
+    .register__info h2 {
+        font-size: 28px;
+    }
+
+    .features {
+        grid-template-columns: 1fr;
+    }
+
+    .form {
+        padding: 24px 18px;
+    }
+
+    .field-row {
+        grid-template-columns: 1fr;
+        gap: 0;
+    }
+
+    .teacher__about {
+        padding: 24px 18px;
+    }
+
+    .qiraat {
+        grid-template-columns: 1fr;
+    }
+}

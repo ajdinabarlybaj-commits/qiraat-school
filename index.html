@@ -1,0 +1,402 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>qiraat.school — Құран және араб тілі сабақтары</title>
+    <meta name="description" content="Құран мен араб тілін нөлден үйреніңіз: әліппе, махраж, тәжуид, араб тілі. Жеке онлайн және офлайн сабақтар, Түркістан.">
+
+    <!-- Қаріптер: кирилл үшін Manrope, араб жазуы үшін Amiri -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Manrope:wght@400;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- ===== Навигация ===== -->
+    <header class="topbar">
+        <div class="container topbar__inner">
+            <a href="#home" class="logo">
+                <span class="logo__ar">ق</span>
+                <span>qiraat.school</span>
+            </a>
+
+            <button class="menu-btn" id="menuBtn" aria-label="Мәзір">☰</button>
+
+            <nav class="nav" id="nav">
+                <a href="#teacher">Ұстаз</a>
+                <a href="#program">Не үйренесіз</a>
+                <a href="#price">Бағасы</a>
+                <a href="#faq">Сұрақтар</a>
+                <a href="#register" class="btn btn--small">Тіркелу</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- ===== Басты бөлім ===== -->
+    <section class="hero" id="home">
+        <div class="container hero__inner">
+            <div class="hero__text">
+                <p class="badge">Сынақ сабаққа жазылыңыз</p>
+                <h1>Құран мен араб тілін <span class="accent">нөлден</span> үйреніңіз</h1>
+                <p class="hero__lead">
+                    Әліппеден бастап Құранды тәжуидпен қатесіз, әуезді оқуға дейін.
+                    Жеке сабақтарды 10 қырағат бойынша ижазасы бар ұстаз
+                    Нұрмұхаммед Жұмабай жүргізеді.
+                </p>
+                <div class="hero__actions">
+                    <a href="#register" class="btn">Сабаққа жазылу</a>
+                    <a href="#program" class="btn btn--ghost">Не үйренесіз?</a>
+                </div>
+
+                <ul class="stats">
+                    <li><strong>10</strong><span>қырағат ижазасы</span></li>
+                    <li><strong>1 : 1</strong><span>жеке сабақ</span></li>
+                    <li><strong>Онлайн</strong><span>немесе офлайн</span></li>
+                </ul>
+            </div>
+
+            <div class="hero__art" aria-hidden="true">
+                <div class="art-card">
+                    <p class="art-card__ar">وَرَتِّلِ الْقُرْآنَ تَرْتِيلًا</p>
+                    <p class="art-card__kz">«Құранды тәртілмен оқы» (Мүззәммил, 4)</p>
+                </div>
+                <div class="letters">
+                    <span>ا</span><span>ب</span><span>ت</span><span>ث</span>
+                    <span>ج</span><span>ح</span><span>خ</span><span>د</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== Артықшылықтар ===== -->
+    <section class="section" id="about">
+        <div class="container">
+            <h2 class="section__title">Неге qiraat.school?</h2>
+            <p class="section__sub">Әр шәкіртке жеке көңіл бөлінеді</p>
+
+            <div class="features">
+                <div class="feature">
+                    <div class="feature__icon">📜</div>
+                    <h3>Ижазасы бар ұстаз</h3>
+                    <p>10 қырағат бойынша ижаза алған, сәнәдпен үйретілген маман.</p>
+                </div>
+                <div class="feature">
+                    <div class="feature__icon">👤</div>
+                    <h3>Тек жеке сабақ</h3>
+                    <p>Ұстаз бен шәкірт бір-бір — қателер бірден түзетіледі.</p>
+                </div>
+                <div class="feature">
+                    <div class="feature__icon">✍️</div>
+                    <h3>Нөлден бастаймыз</h3>
+                    <p>Араб әріптерін білмесеңіз де болады — бәрін басынан үйретеміз.</p>
+                </div>
+                <div class="feature">
+                    <div class="feature__icon">💻</div>
+                    <h3>Онлайн немесе офлайн</h3>
+                    <p>Түркістанда ұстазбен бетпе-бет немесе кез келген қаладан онлайн.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== Ұстаз туралы ===== -->
+    <section class="section section--tinted" id="teacher">
+        <div class="container">
+            <h2 class="section__title">Сіздің ұстазыңыз</h2>
+            <p class="section__sub">Курсты ижазасы бар маман жүргізеді</p>
+
+            <div class="teacher">
+                <div class="teacher__card">
+                    <div class="teacher__avatar">ن</div>
+                    <h3>Жұмабай Нұрмұхаммед Ерғалиұлы</h3>
+                    <p class="teacher__role">Құран ұстазы, қари</p>
+                    <p class="teacher__ijaza">10 қырағат бойынша ижаза иесі</p>
+
+                    <div class="socials">
+                        <a href="https://www.instagram.com/nurmukhammed.zh/" target="_blank" rel="noopener" class="social">
+                            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.2c3.2 0 3.6 0 4.8.1 1.2.1 1.8.2 2.2.4.6.2 1 .5 1.4.9.4.4.7.8.9 1.4.2.4.4 1.1.4 2.2.1 1.3.1 1.6.1 4.8s0 3.6-.1 4.8c-.1 1.2-.2 1.8-.4 2.2-.2.6-.5 1-.9 1.4-.4.4-.8.7-1.4.9-.4.2-1.1.4-2.2.4-1.3.1-1.6.1-4.8.1s-3.6 0-4.8-.1c-1.2-.1-1.8-.2-2.2-.4-.6-.2-1-.5-1.4-.9-.4-.4-.7-.8-.9-1.4-.2-.4-.4-1.1-.4-2.2C2.2 15.600 2.2 15.2 2.2 12s0-3.6.1-4.8c.1-1.2.2-1.8.4-2.2.2-.6.5-1 .9-1.4.4-.4.8-.7 1.4-.9.4-.2 1.1-.4 2.2-.4C8.4 2.2 8.8 2.2 12 2.2zm0 4.7a5.1 5.1 0 1 0 0 10.2 5.1 5.1 0 0 0 0-10.2zm0 8.4a3.3 3.3 0 1 1 0-6.6 3.3 3.3 0 0 1 0 6.6zm5.3-9.8a1.2 1.2 0 1 0 0 2.4 1.2 1.2 0 0 0 0-2.4z"/></svg>
+                            @nurmukhammed.zh
+                        </a>
+                        <a href="https://www.instagram.com/_tilawa.school/" target="_blank" rel="noopener" class="social">
+                            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.2c3.2 0 3.6 0 4.8.1 1.2.1 1.8.2 2.2.4.6.2 1 .5 1.4.9.4.4.7.8.9 1.4.2.4.4 1.1.4 2.2.1 1.3.1 1.6.1 4.8s0 3.6-.1 4.8c-.1 1.2-.2 1.8-.4 2.2-.2.6-.5 1-.9 1.4-.4.4-.8.7-1.4.9-.4.2-1.1.4-2.2.4-1.3.1-1.6.1-4.8.1s-3.6 0-4.8-.1c-1.2-.1-1.8-.2-2.2-.4-.6-.2-1-.5-1.4-.9-.4-.4-.7-.8-.9-1.4-.2-.4-.4-1.1-.4-2.2C2.2 15.6 2.2 15.2 2.2 12s0-3.6.1-4.8c.1-1.2.2-1.8.4-2.2.2-.6.5-1 .9-1.4.4-.4.8-.7 1.4-.9.4-.2 1.1-.4 2.2-.4C8.4 2.2 8.8 2.2 12 2.2zm0 4.7a5.1 5.1 0 1 0 0 10.2 5.1 5.1 0 0 0 0-10.2zm0 8.4a3.3 3.3 0 1 1 0-6.6 3.3 3.3 0 0 1 0 6.6zm5.3-9.8a1.2 1.2 0 1 0 0 2.4 1.2 1.2 0 0 0 0-2.4z"/></svg>
+                            Курс парақшасы
+                        </a>
+                    </div>
+                </div>
+
+                <div class="teacher__about">
+                    <h3>Ижаза дегеніміз не?</h3>
+                    <p>
+                        <strong>Ижаза (إجازة)</strong> — Құранды оқуға және оны басқаларға үйретуге берілетін ресми рұқсат.
+                        Оны шәкірт ұстазының алдында Құранды басынан аяғына дейін жатқа немесе қараған күйде
+                        мінсіз оқып шыққаннан кейін ғана алады. Ижазамен бірге <strong>сәнәд</strong> (иснад) беріледі —
+                        ұстаздан ұстазға үзілмей жалғасып, Пайғамбарымыз ﷺ-ға дейін жететін оқу тізбегі.
+                    </p>
+
+                    <h3>10 қырағат дегеніміз не?</h3>
+                    <p>
+                        <strong>Қырағат (القراءات)</strong> — Құран аяттарын оқудың Пайғамбарымыз ﷺ-дан жеткен, сенімді
+                        тізбекпен бекітілген түрлері. Ғалымдар мүтәуатир (көпшілік арқылы күмәнсіз жеткен) деп мойындаған
+                        <strong>он қырағат</strong> бар. Әр қырағаттың екі рауиі (жеткізушісі) болғандықтан, барлығы
+                        <strong>20 риуаят</strong> құрайды. Біздің елде көбіне Асым қырағатының Хафс риуаяты оқылады.
+                    </p>
+
+                    <p>
+                        Он қырағаттың барлығына ижаза алу — Құран ілімінің ең жоғары деңгейлерінің бірі. Ол үшін
+                        әр имамның оқу ерекшеліктерін, тәжуид ережелерін және олардың айырмашылықтарын терең меңгеру қажет.
+                    </p>
+
+                    <div class="qiraat">
+                        <div><b>1. Нафиғ</b><span>Қалун, Варш</span></div>
+                        <div><b>2. Ибн Кәсир</b><span>әл-Баззи, Қунбул</span></div>
+                        <div><b>3. Әбу Амр</b><span>әд-Дури, әс-Сүси</span></div>
+                        <div><b>4. Ибн Амир</b><span>Хишам, Ибн Закуан</span></div>
+                        <div><b>5. Асым</b><span>Шуғба, Хафс</span></div>
+                        <div><b>6. Хамза</b><span>Халаф, Халлад</span></div>
+                        <div><b>7. Кисаи</b><span>Әбул-Харис, әд-Дури</span></div>
+                        <div><b>8. Әбу Жағфар</b><span>Ибн Уардан, Ибн Жаммаз</span></div>
+                        <div><b>9. Яғқуб</b><span>Рууайс, Рауһ</span></div>
+                        <div><b>10. Халаф</b><span>Исхақ, Идрис</span></div>
+                    </div>
+
+                    <p class="teacher__note">
+                        Сондықтан шәкірттер әріптердің махражын, тәжуидті және дұрыс оқу мәнерін
+                        ижазасы бар ұстаздан, сенімді дереккөзден үйренеді.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== Не үйренесіз ===== -->
+    <section class="section" id="program">
+        <div class="container">
+            <h2 class="section__title">Не үйренесіз?</h2>
+            <p class="section__sub">Құран мен араб тілін нөлден бастап үйретемін! 📖✨</p>
+
+            <div class="levels levels--4">
+                <article class="level">
+                    <span class="level__tag">01</span>
+                    <h3>Араб әліппесі</h3>
+                    <p class="level__ar">الحُرُوف</p>
+                    <p class="level__text">Әріптерді дұрыс жазу және оқу.</p>
+                </article>
+
+                <article class="level">
+                    <span class="level__tag">02</span>
+                    <h3>Махраж</h3>
+                    <p class="level__ar">المَخَارِج</p>
+                    <p class="level__text">Әр әріпті өз шығу орнынан дұрыс дыбыстау.</p>
+                </article>
+
+                <article class="level">
+                    <span class="level__tag">03</span>
+                    <h3>Тәжуид ережелері</h3>
+                    <p class="level__ar">التَّجْوِيد</p>
+                    <p class="level__text">Құранды қатесіз, әуезді оқу.</p>
+                </article>
+
+                <article class="level">
+                    <span class="level__tag">04</span>
+                    <h3>Араб тілі</h3>
+                    <p class="level__ar">اللُّغَة العَرَبِيَّة</p>
+                    <p class="level__text">Сөйлеу, грамматика, сөздік қор.</p>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== Бағасы ===== -->
+    <section class="section section--tinted" id="price">
+        <div class="container">
+            <h2 class="section__title">Бағасы</h2>
+            <p class="section__sub">Барлық сабақтар — жеке (ұстаз бен шәкірт бір-бір)</p>
+
+            <div class="prices">
+                <div class="price">
+                    <h3>Сынақ сабақ</h3>
+                    <p class="price__value">Тегін</p>
+                    <ul>
+                        <li>Ұстазбен танысу</li>
+                        <li>Деңгейіңізді анықтау</li>
+                        <li>Оқу жоспарын құру</li>
+                    </ul>
+                    <a href="#register" class="btn btn--ghost" data-type="trial">Жазылу</a>
+                </div>
+
+                <div class="price">
+                    <h3>Жеке онлайн</h3>
+                    <p class="price__value">30 000 ₸<span>/ай</span></p>
+                    <ul>
+                        <li>Кез келген қаладан</li>
+                        <li>Бейнебайланыс арқылы</li>
+                        <li>Ыңғайлы уақыт</li>
+                    </ul>
+                    <a href="#register" class="btn btn--ghost" data-type="online">Таңдау</a>
+                </div>
+
+                <div class="price price--featured">
+                    <p class="price__ribbon">Бетпе-бет</p>
+                    <h3>Жеке офлайн</h3>
+                    <p class="price__value">50 000 ₸<span>/ай</span></p>
+                    <ul>
+                        <li>Түркістан, Батырбеков 6</li>
+                        <li>Ұстазбен бетпе-бет</li>
+                        <li>Махраж бен тәжуидке толық бақылау</li>
+                    </ul>
+                    <a href="#register" class="btn" data-type="offline">Таңдау</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== Тіркелу формасы ===== -->
+    <section class="section section--dark" id="register">
+        <div class="container register">
+            <div class="register__info">
+                <h2>Сабаққа жазылу</h2>
+                <p>Форманы толтырып, батырманы басыңыз — өтініш WhatsApp арқылы ұстазға жіберіледі. Жақын арада хабарласып, уақытты келісеміз.</p>
+                <ul class="checks">
+                    <li>Сынақ сабақтан бастауға болады</li>
+                    <li>Деңгейіңізге сай жеке жоспар</li>
+                    <li>Ыңғайлы уақытты өзіңіз таңдайсыз</li>
+                </ul>
+            </div>
+
+            <form class="form" id="regForm" novalidate>
+                <div class="field">
+                    <label for="name">Аты-жөніңіз *</label>
+                    <input type="text" id="name" name="name" placeholder="Мысалы: Айдана Серікқызы" required>
+                    <small class="error"></small>
+                </div>
+
+                <div class="field-row">
+                    <div class="field">
+                        <label for="phone">Телефон нөмірі *</label>
+                        <input type="tel" id="phone" name="phone" placeholder="+7 (7__) ___-__-__" required>
+                        <small class="error"></small>
+                    </div>
+
+                    <div class="field">
+                        <label for="age">Жасыңыз</label>
+                        <input type="number" id="age" name="age" min="5" max="90" placeholder="18">
+                        <small class="error"></small>
+                    </div>
+                </div>
+
+                <fieldset class="field">
+                    <legend>Сабақ түрі *</legend>
+                    <div class="radios">
+                        <label><input type="radio" name="type" value="trial" checked> Сынақ сабақ</label>
+                        <label><input type="radio" name="type" value="online"> Жеке онлайн</label>
+                        <label><input type="radio" name="type" value="offline"> Жеке офлайн</label>
+                    </div>
+                </fieldset>
+
+                <div class="field">
+                    <label for="topic">Не үйренгіңіз келеді? *</label>
+                    <select id="topic" name="topic" required>
+                        <option value="">Таңдаңыз</option>
+                        <option>Араб әліппесі (нөлден)</option>
+                        <option>Махраж</option>
+                        <option>Тәжуид ережелері</option>
+                        <option>Араб тілі</option>
+                        <option>Білмеймін — ұстаз анықтасын</option>
+                    </select>
+                    <small class="error"></small>
+                </div>
+
+                <div class="field">
+                    <label for="time">Ыңғайлы уақыт</label>
+                    <select id="time" name="time">
+                        <option>Таңертең</option>
+                        <option>Түсте</option>
+                        <option>Кешке</option>
+                    </select>
+                </div>
+
+                <div class="field">
+                    <label for="comment">Қосымша пікір</label>
+                    <textarea id="comment" name="comment" rows="3" placeholder="Сұрағыңыз болса, жазыңыз..."></textarea>
+                </div>
+
+                <label class="agree">
+                    <input type="checkbox" id="agree" required>
+                    Жеке деректерімді өңдеуге келісемін
+                </label>
+                <small class="error" id="agreeError"></small>
+
+                <button type="submit" class="btn btn--full">Жазылу (WhatsApp арқылы)</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- ===== Жиі қойылатын сұрақтар ===== -->
+    <section class="section" id="faq">
+        <div class="container container--narrow">
+            <h2 class="section__title">Жиі қойылатын сұрақтар</h2>
+
+            <details class="faq">
+                <summary>Араб әріптерін мүлдем білмесем, бола ма?</summary>
+                <p>Әрине! Сабақ әліппеден басталады, ешқандай дайындық қажет емес.</p>
+            </details>
+            <details class="faq">
+                <summary>Сынақ сабақ не үшін керек?</summary>
+                <p>Ұстазбен танысып, деңгейіңізді анықтайсыз. Сосын сізге қай бағыттан бастау керек екенін және жеке оқу жоспарын ұсынамыз.</p>
+            </details>
+            <details class="faq">
+                <summary>Онлайн сабақ қалай өтеді?</summary>
+                <p>Ұстазбен бейнебайланыс арқылы жеке өтеді. Түркістаннан тыс жерде тұрсаңыз да оқи аласыз.</p>
+            </details>
+            <details class="faq">
+                <summary>Офлайн сабақ қайда өтеді?</summary>
+                <p>Түркістан қаласы, Батырбеков көшесі, 6.</p>
+            </details>
+            <details class="faq">
+                <summary>Топтық сабақ бар ма?</summary>
+                <p>Жоқ, барлық сабақтар тек жеке өтеді — сондықтан ұстаз толық көңілін сізге бөледі.</p>
+            </details>
+        </div>
+    </section>
+
+    <!-- ===== Төменгі бөлім ===== -->
+    <footer class="footer">
+        <div class="container footer__inner">
+            <div>
+                <a href="#home" class="logo logo--light">
+                    <span class="logo__ar">ق</span>
+                    <span>qiraat.school</span>
+                </a>
+                <p>Құран және араб тілі сабақтары</p>
+            </div>
+            <div>
+                <p>Ұстаз: Жұмабай Нұрмұхаммед Ерғалиұлы</p>
+                <p>📍 Түркістан қ., Батырбеков к-сі, 6</p>
+                <p>📞 <a href="tel:+77777945217">8 777 794 52 17</a></p>
+            </div>
+            <div class="footer__social">
+                <a href="https://www.instagram.com/_tilawa.school/" target="_blank" rel="noopener">Instagram: курс парақшасы</a>
+                <a href="https://www.instagram.com/nurmukhammed.zh/" target="_blank" rel="noopener">Instagram: @nurmukhammed.zh</a>
+            </div>
+            <p class="footer__copy">© 2026 qiraat.school. Барлық құқықтар қорғалған.</p>
+        </div>
+    </footer>
+
+    <!-- Сәтті тіркелу терезесі -->
+    <div class="modal" id="modal" hidden>
+        <div class="modal__box">
+            <div class="modal__icon">✓</div>
+            <h3>Рахмет, <span id="modalName"></span>!</h3>
+            <p>WhatsApp ашылды — дайын хабарламаны <b>жіберу</b> батырмасын басуды ұмытпаңыз. Жақын арада сізге хабарласамыз.</p>
+            <p class="modal__ar">شُكْرًا جَزِيلًا</p>
+            <button class="btn" id="modalClose">Жабу</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
